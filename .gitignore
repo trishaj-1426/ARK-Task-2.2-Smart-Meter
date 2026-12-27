@@ -1,0 +1,30 @@
+﻿# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Local Python environments
+.venv/
+venv/
+env/
+.train-venv/
+.camera-venv/
+
+# Local test and training outputs
+test-results/
+runs/
+wandb/
+*.log
+
+# Local secrets and machine configuration
+.env
+
+# Operating system and editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

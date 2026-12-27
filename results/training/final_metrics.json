@@ -1,0 +1,32 @@
+{
+  "model": "yolo11n.pt",
+  "best_checkpoint": "C:\\Users\\Trisha\\OneDrive\\Desktop\\Trisha\\smart_meter\\runs\\detect\\runs\\train\\meter_yolo11n_seed42-2\\weights\\best.pt",
+  "dataset_yaml": "C:\\Users\\Trisha\\OneDrive\\Desktop\\Trisha\\smart_meter\\ARK Perception Selections YOLO dataset\\data.yaml",
+  "epochs_requested": 100,
+  "image_size": 640,
+  "batch": 4,
+  "seed": 42,
+  "device": "cpu",
+  "class_names": {
+    "0": "0",
+    "1": "1",
+    "2": "2",
+    "3": "3",
+    "4": "4",
+    "5": "5",
+    "6": "6",
+    "7": "7",
+    "8": "8",
+    "9": "9",
+    "10": ".",
+    "11": "A",
+    "12": "V",
+    "13": "U",
+    "14": "-"
+  },
+  "precision": 0.8895178254632845,
+  "recall": 0.9789280445407673,
+  "mAP50": 1.0,
+  "mAP50_95": 0.8050966420171429,
+  "best_checkpoint_bytes": 5490650
+}

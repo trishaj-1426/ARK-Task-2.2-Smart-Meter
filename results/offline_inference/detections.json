@@ -1,0 +1,712 @@
+{
+  "model": "models/meter_yolo11n_int8.tflite",
+  "model_bytes": 3180623,
+  "input_shape": [
+    1,
+    3,
+    640,
+    640
+  ],
+  "input_dtype": "float32",
+  "output_shape": [
+    1,
+    19,
+    8400
+  ],
+  "output_dtype": "float32",
+  "confidence_threshold": 0.25,
+  "nms_iou_threshold": 0.3,
+  "images_directory": "dataset/images/val",
+  "image_count": 12,
+  "reference_checkpoint": "models/best.pt",
+  "images": [
+    {
+      "image": "frame_0003.jpg",
+      "width": 1280,
+      "height": 720,
+      "inference_ms": 91.865,
+      "detections": [
+        {
+          "class_id": 8,
+          "class_name": "8",
+          "confidence": 0.867644,
+          "xyxy": [
+            345.809,
+            107.537,
+            471.634,
+            309.894
+          ],
+          "segment_bits": "1111111",
+          "segment_symbol": "8"
+        },
+        {
+          "class_id": 1,
+          "class_name": "1",
+          "confidence": 0.719918,
+          "xyxy": [
+            598.404,
+            101.642,
+            630.554,
+            283.0
+          ],
+          "segment_bits": "0110000",
+          "segment_symbol": "1"
+        },
+        {
+          "class_id": 10,
+          "class_name": ".",
+          "confidence": 0.683815,
+          "xyxy": [
+            463.776,
+            268.562,
+            497.103,
+            303.678
+          ],
+          "segment_bits": "dot",
+          "segment_symbol": "."
+        }
+      ],
+      "reference_detection_count": 3,
+      "annotated_image": "frame_0003_annotated.jpg"
+    },
+    {
+      "image": "frame_0004.jpg",
+      "width": 1280,
+      "height": 720,
+      "inference_ms": 81.713,
+      "detections": [
+        {
+          "class_id": 0,
+          "class_name": "0",
+          "confidence": 0.981611,
+          "xyxy": [
+            343.639,
+            104.581,
+            470.476,
+            310.208
+          ],
+          "segment_bits": "1111110",
+          "segment_symbol": "0"
+        },
+        {
+          "class_id": 9,
+          "class_name": "9",
+          "confidence": 0.773927,
+          "xyxy": [
+            510.281,
+            95.954,
+            632.384,
+            302.075
+          ],
+          "segment_bits": "1111011",
+          "segment_symbol": "9"
+        },
+        {
+          "class_id": 10,
+          "class_name": ".",
+          "confidence": 0.617466,
+          "xyxy": [
+            458.988,
+            273.653,
+            494.486,
+            306.194
+          ],
+          "segment_bits": "dot",
+          "segment_symbol": "."
+        }
+      ],
+      "reference_detection_count": 3,
+      "annotated_image": "frame_0004_annotated.jpg"
+    },
+    {
+      "image": "frame_0009.jpg",
+      "width": 1280,
+      "height": 720,
+      "inference_ms": 70.507,
+      "detections": [
+        {
+          "class_id": 5,
+          "class_name": "5",
+          "confidence": 0.962462,
+          "xyxy": [
+            439.6,
+            370.598,
+            589.875,
+            622.021
+          ],
+          "segment_bits": "1011011",
+          "segment_symbol": "5"
+        },
+        {
+          "class_id": 4,
+          "class_name": "4",
+          "confidence": 0.951632,
+          "xyxy": [
+            638.615,
+            352.112,
+            785.591,
+            569.96
+          ],
+          "segment_bits": "0110011",
+          "segment_symbol": "4"
+        },
+        {
+          "class_id": 10,
+          "class_name": ".",
+          "confidence": 0.634526,
+          "xyxy": [
+            578.594,
+            561.695,
+            623.215,
+            606.053
+          ],
+          "segment_bits": "dot",
+          "segment_symbol": "."
+        }
+      ],
+      "reference_detection_count": 3,
+      "annotated_image": "frame_0009_annotated.jpg"
+    },
+    {
+      "image": "frame_0011.jpg",
+      "width": 1280,
+      "height": 720,
+      "inference_ms": 65.85,
+      "detections": [
+        {
+          "class_id": 0,
+          "class_name": "0",
+          "confidence": 0.985148,
+          "xyxy": [
+            476.208,
+            390.058,
+            626.792,
+            647.511
+          ],
+          "segment_bits": "1111110",
+          "segment_symbol": "0"
+        },
+        {
+          "class_id": 7,
+          "class_name": "7",
+          "confidence": 0.895466,
+          "xyxy": [
+            273.568,
+            412.135,
+            423.933,
+            662.738
+          ],
+          "segment_bits": "1110000",
+          "segment_symbol": "7"
+        },
+        {
+          "class_id": 10,
+          "class_name": ".",
+          "confidence": 0.739236,
+          "xyxy": [
+            405.11,
+            620.182,
+            452.618,
+            663.967
+          ],
+          "segment_bits": "dot",
+          "segment_symbol": "."
+        }
+      ],
+      "reference_detection_count": 3,
+      "annotated_image": "frame_0011_annotated.jpg"
+    },
+    {
+      "image": "frame_0012.jpg",
+      "width": 1280,
+      "height": 720,
+      "inference_ms": 69.277,
+      "detections": [
+        {
+          "class_id": 8,
+          "class_name": "8",
+          "confidence": 0.965064,
+          "xyxy": [
+            233.518,
+            293.686,
+            410.667,
+            568.961
+          ],
+          "segment_bits": "1111111",
+          "segment_symbol": "8"
+        },
+        {
+          "class_id": 10,
+          "class_name": ".",
+          "confidence": 0.762558,
+          "xyxy": [
+            391.59,
+            512.143,
+            441.876,
+            558.826
+          ],
+          "segment_bits": "dot",
+          "segment_symbol": "."
+        },
+        {
+          "class_id": 1,
+          "class_name": "1",
+          "confidence": 0.738777,
+          "xyxy": [
+            576.885,
+            284.86,
+            626.63,
+            522.83
+          ],
+          "segment_bits": "0110000",
+          "segment_symbol": "1"
+        },
+        {
+          "class_id": 11,
+          "class_name": "A",
+          "confidence": 0.609006,
+          "xyxy": [
+            233.26,
+            301.509,
+            415.369,
+            573.961
+          ],
+          "segment_bits": "1111111",
+          "segment_symbol": "8"
+        }
+      ],
+      "reference_detection_count": 4,
+      "annotated_image": "frame_0012_annotated.jpg"
+    },
+    {
+      "image": "frame_0018.jpg",
+      "width": 1280,
+      "height": 720,
+      "inference_ms": 70.529,
+      "detections": [
+        {
+          "class_id": 2,
+          "class_name": "2",
+          "confidence": 0.958846,
+          "xyxy": [
+            28.251,
+            325.149,
+            203.518,
+            588.852
+          ],
+          "segment_bits": "1101101",
+          "segment_symbol": "2"
+        },
+        {
+          "class_id": 5,
+          "class_name": "5",
+          "confidence": 0.921464,
+          "xyxy": [
+            257.204,
+            315.686,
+            411.746,
+            572.247
+          ],
+          "segment_bits": "1011011",
+          "segment_symbol": "5"
+        },
+        {
+          "class_id": 6,
+          "class_name": "6",
+          "confidence": 0.870362,
+          "xyxy": [
+            467.377,
+            308.677,
+            608.567,
+            554.195
+          ],
+          "segment_bits": "1011111",
+          "segment_symbol": "6"
+        },
+        {
+          "class_id": 10,
+          "class_name": ".",
+          "confidence": 0.751185,
+          "xyxy": [
+            395.772,
+            521.891,
+            440.524,
+            563.202
+          ],
+          "segment_bits": "dot",
+          "segment_symbol": "."
+        },
+        {
+          "class_id": 8,
+          "class_name": "8",
+          "confidence": 0.502902,
+          "xyxy": [
+            460.866,
+            313.12,
+            606.73,
+            553.148
+          ],
+          "segment_bits": "1011111",
+          "segment_symbol": "6"
+        }
+      ],
+      "reference_detection_count": 5,
+      "annotated_image": "frame_0018_annotated.jpg"
+    },
+    {
+      "image": "frame_0024.jpg",
+      "width": 1280,
+      "height": 720,
+      "inference_ms": 66.727,
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "3",
+          "confidence": 0.942166,
+          "xyxy": [
+            514.815,
+            30.822,
+            615.909,
+            203.168
+          ],
+          "segment_bits": "1111001",
+          "segment_symbol": "3"
+        },
+        {
+          "class_id": 1,
+          "class_name": "1",
+          "confidence": 0.743218,
+          "xyxy": [
+            446.819,
+            34.028,
+            475.453,
+            195.587
+          ],
+          "segment_bits": "0110000",
+          "segment_symbol": "1"
+        }
+      ],
+      "reference_detection_count": 2,
+      "annotated_image": "frame_0024_annotated.jpg"
+    },
+    {
+      "image": "frame_0026.jpg",
+      "width": 1280,
+      "height": 720,
+      "inference_ms": 63.087,
+      "detections": [
+        {
+          "class_id": 5,
+          "class_name": "5",
+          "confidence": 0.98152,
+          "xyxy": [
+            799.395,
+            467.453,
+            927.298,
+            680.219
+          ],
+          "segment_bits": "1011011",
+          "segment_symbol": "5"
+        },
+        {
+          "class_id": 2,
+          "class_name": "2",
+          "confidence": 0.940396,
+          "xyxy": [
+            620.208,
+            477.737,
+            756.236,
+            692.48
+          ],
+          "segment_bits": "1101101",
+          "segment_symbol": "2"
+        }
+      ],
+      "reference_detection_count": 2,
+      "annotated_image": "frame_0026_annotated.jpg"
+    },
+    {
+      "image": "frame_0038.jpg",
+      "width": 1280,
+      "height": 720,
+      "inference_ms": 63.907,
+      "detections": [
+        {
+          "class_id": 4,
+          "class_name": "4",
+          "confidence": 0.948625,
+          "xyxy": [
+            611.161,
+            55.879,
+            734.597,
+            242.382
+          ],
+          "segment_bits": "0110011",
+          "segment_symbol": "4"
+        },
+        {
+          "class_id": 9,
+          "class_name": "9",
+          "confidence": 0.942093,
+          "xyxy": [
+            770.012,
+            46.538,
+            895.352,
+            251.056
+          ],
+          "segment_bits": "1111011",
+          "segment_symbol": "9"
+        },
+        {
+          "class_id": 1,
+          "class_name": "1",
+          "confidence": 0.562434,
+          "xyxy": [
+            529.752,
+            58.875,
+            568.191,
+            248.63
+          ],
+          "segment_bits": "0110000",
+          "segment_symbol": "1"
+        }
+      ],
+      "reference_detection_count": 3,
+      "annotated_image": "frame_0038_annotated.jpg"
+    },
+    {
+      "image": "frame_0041.jpg",
+      "width": 1280,
+      "height": 720,
+      "inference_ms": 64.384,
+      "detections": [
+        {
+          "class_id": 7,
+          "class_name": "7",
+          "confidence": 0.955765,
+          "xyxy": [
+            629.558,
+            72.905,
+            740.331,
+            271.433
+          ],
+          "segment_bits": "1110000",
+          "segment_symbol": "7"
+        },
+        {
+          "class_id": 2,
+          "class_name": "2",
+          "confidence": 0.794466,
+          "xyxy": [
+            775.269,
+            68.25,
+            905.061,
+            279.025
+          ],
+          "segment_bits": "1101101",
+          "segment_symbol": "2"
+        },
+        {
+          "class_id": 3,
+          "class_name": "3",
+          "confidence": 0.570862,
+          "xyxy": [
+            770.235,
+            71.927,
+            904.888,
+            277.611
+          ],
+          "segment_bits": "1101101",
+          "segment_symbol": "2"
+        },
+        {
+          "class_id": 1,
+          "class_name": "1",
+          "confidence": 0.564997,
+          "xyxy": [
+            528.905,
+            82.564,
+            571.263,
+            276.223
+          ],
+          "segment_bits": "0110000",
+          "segment_symbol": "1"
+        }
+      ],
+      "reference_detection_count": 4,
+      "annotated_image": "frame_0041_annotated.jpg"
+    },
+    {
+      "image": "frame_0048.jpg",
+      "width": 1280,
+      "height": 720,
+      "inference_ms": 63.615,
+      "detections": [
+        {
+          "class_id": 0,
+          "class_name": "0",
+          "confidence": 0.978035,
+          "xyxy": [
+            517.272,
+            65.129,
+            666.457,
+            319.397
+          ],
+          "segment_bits": "1111110",
+          "segment_symbol": "0"
+        },
+        {
+          "class_id": 3,
+          "class_name": "3",
+          "confidence": 0.959351,
+          "xyxy": [
+            86.163,
+            92.586,
+            241.41,
+            377.143
+          ],
+          "segment_bits": "1111001",
+          "segment_symbol": "3"
+        },
+        {
+          "class_id": 2,
+          "class_name": "2",
+          "confidence": 0.947239,
+          "xyxy": [
+            306.644,
+            76.927,
+            464.235,
+            345.847
+          ],
+          "segment_bits": "1101101",
+          "segment_symbol": "2"
+        },
+        {
+          "class_id": 3,
+          "class_name": "3",
+          "confidence": 0.285905,
+          "xyxy": [
+            303.833,
+            80.375,
+            466.17,
+            344.346
+          ],
+          "segment_bits": "1101101",
+          "segment_symbol": "2"
+        }
+      ],
+      "reference_detection_count": 4,
+      "annotated_image": "frame_0048_annotated.jpg"
+    },
+    {
+      "image": "frame_0051.jpg",
+      "width": 1280,
+      "height": 720,
+      "inference_ms": 65.286,
+      "detections": [
+        {
+          "class_id": 8,
+          "class_name": "8",
+          "confidence": 0.980343,
+          "xyxy": [
+            306.235,
+            394.705,
+            465.114,
+            640.464
+          ],
+          "segment_bits": "1111111",
+          "segment_symbol": "8"
+        },
+        {
+          "class_id": 8,
+          "class_name": "8",
+          "confidence": 0.971247,
+          "xyxy": [
+            83.174,
+            419.653,
+            245.959,
+            671.461
+          ],
+          "segment_bits": "1111111",
+          "segment_symbol": "8"
+        },
+        {
+          "class_id": 8,
+          "class_name": "8",
+          "confidence": 0.959205,
+          "xyxy": [
+            511.879,
+            371.832,
+            661.358,
+            609.984
+          ],
+          "segment_bits": "1111111",
+          "segment_symbol": "8"
+        },
+        {
+          "class_id": 10,
+          "class_name": ".",
+          "confidence": 0.749236,
+          "xyxy": [
+            449.442,
+            586.607,
+            489.91,
+            625.764
+          ],
+          "segment_bits": "dot",
+          "segment_symbol": "."
+        },
+        {
+          "class_id": 10,
+          "class_name": ".",
+          "confidence": 0.743621,
+          "xyxy": [
+            237.945,
+            617.771,
+            279.792,
+            657.231
+          ],
+          "segment_bits": "dot",
+          "segment_symbol": "."
+        },
+        {
+          "class_id": 10,
+          "class_name": ".",
+          "confidence": 0.574628,
+          "xyxy": [
+            642.107,
+            559.934,
+            679.613,
+            596.416
+          ],
+          "segment_bits": "dot",
+          "segment_symbol": "."
+        }
+      ],
+      "reference_detection_count": 6,
+      "annotated_image": "frame_0051_annotated.jpg"
+    }
+  ],
+  "custom_detection_count": 42,
+  "reference_detection_count": 42,
+  "same_class_matches_iou50": 42,
+  "mean_iou_of_matches": 0.9860930652072294,
+  "confidence_filter_check": {
+    "passed": true,
+    "minimum_threshold": 0.25
+  },
+  "box_bounds_check": {
+    "passed": true,
+    "all_boxes_inside_image": true
+  },
+  "classwise_nms_check": {
+    "passed": true,
+    "threshold": 0.3,
+    "max_retained_same_class_iou": 0.0,
+    "synthetic_overlap_probe_passed": true
+  },
+  "note": "Offline host results only; no Raspberry Pi or real-time performance claim.",
+  "matched_fraction_of_reference": 1.0,
+  "reference_match_note": "Compare with Ultralytics best.pt at identical confidence/NMS thresholds.",
+  "mean_litert_inference_ms_per_image": 69.729
+}

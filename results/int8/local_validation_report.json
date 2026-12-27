@@ -1,0 +1,49 @@
+{
+    "evaluation_source":  "Independent local validation; Colab JSON report was not available in the workspace or Downloads.",
+    "checkpoint_path":  "runs\\detect\\runs\\train\\meter_yolo11n_seed42-2\\weights\\best.pt",
+    "checkpoint_size_bytes":  5490650,
+    "checkpoint_sha256":  "D101ADFA94B4FCE3A7DF9BC9B62C6E629BC2B78099B3A7C1C700DB296A3E4D97",
+    "tflite_source_download":  "Colab artifact downloaded locally; original download retained.",
+    "tflite_project_copy":  "artifacts\\int8_export\\meter_yolo11n_int8.tflite",
+    "tflite_size_bytes":  3180623,
+    "tflite_sha256":  "C456E643D0328725E856238AB1443DBAE4B9FFE8BCAA08DC7B8DED751D4DDBCA",
+    "size_reduction_percent":  42.07,
+    "tflite_flatbuffer_magic":  "TFL3",
+    "interpreter":  "ai-edge-litert 2.4.1 / XNNPACK",
+    "input_shape":  "[1, 3, 640, 640]",
+    "input_dtype":  "float32",
+    "output_shapes":  [
+                          "[1, 19, 8400]"
+                      ],
+    "output_dtypes":  [
+                          "float32"
+                      ],
+    "internal_tensor_dtypes":  [
+                                   "float32",
+                                   "int32",
+                                   "int8"
+                               ],
+    "int8_tensor_count":  427,
+    "local_smoke_inference":  "Passed: invoked on validation image frame_0003.jpg; outputs finite.",
+    "validation_dataset":  "ARK Perception Selections YOLO dataset/data.yaml",
+    "validation_images":  12,
+    "validation_boxes":  38,
+    "calibration_split_in_notebook":  "train, fraction=1.0",
+    "calibration_split_for_completed_Colab_export_verified":  false,
+    "precision_fp32":  0.889517815331607,
+    "recall_fp32":  0.97892804169718417,
+    "map50_fp32":  1,
+    "map50_95_fp32":  0.80509664201714293,
+    "precision_int8":  0.88369250042449721,
+    "recall_int8":  0.980694163617471,
+    "map50_int8":  1,
+    "map50_95_int8":  0.80045004500450034,
+    "detections_fp32":  42,
+    "detections_int8":  42,
+    "same_class_matches_iou50":  42,
+    "matched_fraction":  1,
+    "mean_iou_of_matches":  0.98609304845939638,
+    "validation_note":  "Class 12 (V) has zero examples; it cannot be learned or evaluated.",
+    "raspberry_pi_deployment_verified":  false,
+    "raspberry_pi_fps_verified":  false
+}

@@ -1,0 +1,1441 @@
+{
+  "dataset": "C:\\Users\\Trisha\\OneDrive\\Desktop\\Trisha\\smart_meter\\ARK Perception Selections YOLO dataset",
+  "train_crop_count": 149,
+  "validation_crop_count": 38,
+  "train_supported_count": 126,
+  "validation_supported_count": 29,
+  "selection_split": "train only",
+  "selected_parameters": {
+    "threshold": 250,
+    "active_fraction": 0.3,
+    "target_aspect": 0.65,
+    "train_accuracy": 0.8968253968253969
+  },
+  "validation_accuracy_supported_classes": 1.0,
+  "validation_per_class": {
+    "-": {
+      "count": 0,
+      "correct": 0,
+      "accuracy": null
+    },
+    "0": {
+      "count": 3,
+      "correct": 3,
+      "accuracy": 1.0
+    },
+    "1": {
+      "count": 5,
+      "correct": 5,
+      "accuracy": 1.0
+    },
+    "2": {
+      "count": 4,
+      "correct": 4,
+      "accuracy": 1.0
+    },
+    "3": {
+      "count": 2,
+      "correct": 2,
+      "accuracy": 1.0
+    },
+    "4": {
+      "count": 2,
+      "correct": 2,
+      "accuracy": 1.0
+    },
+    "5": {
+      "count": 3,
+      "correct": 3,
+      "accuracy": 1.0
+    },
+    "6": {
+      "count": 1,
+      "correct": 1,
+      "accuracy": 1.0
+    },
+    "7": {
+      "count": 2,
+      "correct": 2,
+      "accuracy": 1.0
+    },
+    "8": {
+      "count": 5,
+      "correct": 5,
+      "accuracy": 1.0
+    },
+    "9": {
+      "count": 2,
+      "correct": 2,
+      "accuracy": 1.0
+    },
+    "A": {
+      "count": 0,
+      "correct": 0,
+      "accuracy": null
+    },
+    "U": {
+      "count": 0,
+      "correct": 0,
+      "accuracy": null
+    },
+    ".": {
+      "count": 9,
+      "correct": null,
+      "accuracy": null,
+      "note": "No segment pattern or no validation examples."
+    },
+    "V": {
+      "count": 0,
+      "correct": null,
+      "accuracy": null,
+      "note": "No segment pattern or no validation examples."
+    }
+  },
+  "grid": [
+    {
+      "threshold": 180,
+      "active_fraction": 0.1,
+      "target_aspect": 0.45,
+      "train_accuracy": 0.1984126984126984
+    },
+    {
+      "threshold": 180,
+      "active_fraction": 0.1,
+      "target_aspect": 0.55,
+      "train_accuracy": 0.2222222222222222
+    },
+    {
+      "threshold": 180,
+      "active_fraction": 0.1,
+      "target_aspect": 0.65,
+      "train_accuracy": 0.2698412698412698
+    },
+    {
+      "threshold": 180,
+      "active_fraction": 0.1,
+      "target_aspect": 0.75,
+      "train_accuracy": 0.31746031746031744
+    },
+    {
+      "threshold": 180,
+      "active_fraction": 0.2,
+      "target_aspect": 0.45,
+      "train_accuracy": 0.31746031746031744
+    },
+    {
+      "threshold": 180,
+      "active_fraction": 0.2,
+      "target_aspect": 0.55,
+      "train_accuracy": 0.38095238095238093
+    },
+    {
+      "threshold": 180,
+      "active_fraction": 0.2,
+      "target_aspect": 0.65,
+      "train_accuracy": 0.4444444444444444
+    },
+    {
+      "threshold": 180,
+      "active_fraction": 0.2,
+      "target_aspect": 0.75,
+      "train_accuracy": 0.47619047619047616
+    },
+    {
+      "threshold": 180,
+      "active_fraction": 0.3,
+      "target_aspect": 0.45,
+      "train_accuracy": 0.47619047619047616
+    },
+    {
+      "threshold": 180,
+      "active_fraction": 0.3,
+      "target_aspect": 0.55,
+      "train_accuracy": 0.5158730158730159
+    },
+    {
+      "threshold": 180,
+      "active_fraction": 0.3,
+      "target_aspect": 0.65,
+      "train_accuracy": 0.5634920634920635
+    },
+    {
+      "threshold": 180,
+      "active_fraction": 0.3,
+      "target_aspect": 0.75,
+      "train_accuracy": 0.5555555555555556
+    },
+    {
+      "threshold": 180,
+      "active_fraction": 0.4,
+      "target_aspect": 0.45,
+      "train_accuracy": 0.5873015873015873
+    },
+    {
+      "threshold": 180,
+      "active_fraction": 0.4,
+      "target_aspect": 0.55,
+      "train_accuracy": 0.6111111111111112
+    },
+    {
+      "threshold": 180,
+      "active_fraction": 0.4,
+      "target_aspect": 0.65,
+      "train_accuracy": 0.626984126984127
+    },
+    {
+      "threshold": 180,
+      "active_fraction": 0.4,
+      "target_aspect": 0.75,
+      "train_accuracy": 0.5476190476190477
+    },
+    {
+      "threshold": 180,
+      "active_fraction": 0.5,
+      "target_aspect": 0.45,
+      "train_accuracy": 0.6428571428571429
+    },
+    {
+      "threshold": 180,
+      "active_fraction": 0.5,
+      "target_aspect": 0.55,
+      "train_accuracy": 0.6666666666666666
+    },
+    {
+      "threshold": 180,
+      "active_fraction": 0.5,
+      "target_aspect": 0.65,
+      "train_accuracy": 0.6904761904761905
+    },
+    {
+      "threshold": 180,
+      "active_fraction": 0.5,
+      "target_aspect": 0.75,
+      "train_accuracy": 0.47619047619047616
+    },
+    {
+      "threshold": 180,
+      "active_fraction": 0.6,
+      "target_aspect": 0.45,
+      "train_accuracy": 0.746031746031746
+    },
+    {
+      "threshold": 180,
+      "active_fraction": 0.6,
+      "target_aspect": 0.55,
+      "train_accuracy": 0.7698412698412699
+    },
+    {
+      "threshold": 180,
+      "active_fraction": 0.6,
+      "target_aspect": 0.65,
+      "train_accuracy": 0.753968253968254
+    },
+    {
+      "threshold": 180,
+      "active_fraction": 0.6,
+      "target_aspect": 0.75,
+      "train_accuracy": 0.46825396825396826
+    },
+    {
+      "threshold": 180,
+      "active_fraction": 0.7,
+      "target_aspect": 0.45,
+      "train_accuracy": 0.6507936507936508
+    },
+    {
+      "threshold": 180,
+      "active_fraction": 0.7,
+      "target_aspect": 0.55,
+      "train_accuracy": 0.6587301587301587
+    },
+    {
+      "threshold": 180,
+      "active_fraction": 0.7,
+      "target_aspect": 0.65,
+      "train_accuracy": 0.626984126984127
+    },
+    {
+      "threshold": 180,
+      "active_fraction": 0.7,
+      "target_aspect": 0.75,
+      "train_accuracy": 0.373015873015873
+    },
+    {
+      "threshold": 190,
+      "active_fraction": 0.1,
+      "target_aspect": 0.45,
+      "train_accuracy": 0.20634920634920634
+    },
+    {
+      "threshold": 190,
+      "active_fraction": 0.1,
+      "target_aspect": 0.55,
+      "train_accuracy": 0.23015873015873015
+    },
+    {
+      "threshold": 190,
+      "active_fraction": 0.1,
+      "target_aspect": 0.65,
+      "train_accuracy": 0.29365079365079366
+    },
+    {
+      "threshold": 190,
+      "active_fraction": 0.1,
+      "target_aspect": 0.75,
+      "train_accuracy": 0.3333333333333333
+    },
+    {
+      "threshold": 190,
+      "active_fraction": 0.2,
+      "target_aspect": 0.45,
+      "train_accuracy": 0.3492063492063492
+    },
+    {
+      "threshold": 190,
+      "active_fraction": 0.2,
+      "target_aspect": 0.55,
+      "train_accuracy": 0.42063492063492064
+    },
+    {
+      "threshold": 190,
+      "active_fraction": 0.2,
+      "target_aspect": 0.65,
+      "train_accuracy": 0.48412698412698413
+    },
+    {
+      "threshold": 190,
+      "active_fraction": 0.2,
+      "target_aspect": 0.75,
+      "train_accuracy": 0.5158730158730159
+    },
+    {
+      "threshold": 190,
+      "active_fraction": 0.3,
+      "target_aspect": 0.45,
+      "train_accuracy": 0.5396825396825397
+    },
+    {
+      "threshold": 190,
+      "active_fraction": 0.3,
+      "target_aspect": 0.55,
+      "train_accuracy": 0.5793650793650794
+    },
+    {
+      "threshold": 190,
+      "active_fraction": 0.3,
+      "target_aspect": 0.65,
+      "train_accuracy": 0.6111111111111112
+    },
+    {
+      "threshold": 190,
+      "active_fraction": 0.3,
+      "target_aspect": 0.75,
+      "train_accuracy": 0.5873015873015873
+    },
+    {
+      "threshold": 190,
+      "active_fraction": 0.4,
+      "target_aspect": 0.45,
+      "train_accuracy": 0.6349206349206349
+    },
+    {
+      "threshold": 190,
+      "active_fraction": 0.4,
+      "target_aspect": 0.55,
+      "train_accuracy": 0.6587301587301587
+    },
+    {
+      "threshold": 190,
+      "active_fraction": 0.4,
+      "target_aspect": 0.65,
+      "train_accuracy": 0.6746031746031746
+    },
+    {
+      "threshold": 190,
+      "active_fraction": 0.4,
+      "target_aspect": 0.75,
+      "train_accuracy": 0.5714285714285714
+    },
+    {
+      "threshold": 190,
+      "active_fraction": 0.5,
+      "target_aspect": 0.45,
+      "train_accuracy": 0.7142857142857143
+    },
+    {
+      "threshold": 190,
+      "active_fraction": 0.5,
+      "target_aspect": 0.55,
+      "train_accuracy": 0.7380952380952381
+    },
+    {
+      "threshold": 190,
+      "active_fraction": 0.5,
+      "target_aspect": 0.65,
+      "train_accuracy": 0.746031746031746
+    },
+    {
+      "threshold": 190,
+      "active_fraction": 0.5,
+      "target_aspect": 0.75,
+      "train_accuracy": 0.5
+    },
+    {
+      "threshold": 190,
+      "active_fraction": 0.6,
+      "target_aspect": 0.45,
+      "train_accuracy": 0.7936507936507936
+    },
+    {
+      "threshold": 190,
+      "active_fraction": 0.6,
+      "target_aspect": 0.55,
+      "train_accuracy": 0.8174603174603174
+    },
+    {
+      "threshold": 190,
+      "active_fraction": 0.6,
+      "target_aspect": 0.65,
+      "train_accuracy": 0.8015873015873016
+    },
+    {
+      "threshold": 190,
+      "active_fraction": 0.6,
+      "target_aspect": 0.75,
+      "train_accuracy": 0.49206349206349204
+    },
+    {
+      "threshold": 190,
+      "active_fraction": 0.7,
+      "target_aspect": 0.45,
+      "train_accuracy": 0.6666666666666666
+    },
+    {
+      "threshold": 190,
+      "active_fraction": 0.7,
+      "target_aspect": 0.55,
+      "train_accuracy": 0.6746031746031746
+    },
+    {
+      "threshold": 190,
+      "active_fraction": 0.7,
+      "target_aspect": 0.65,
+      "train_accuracy": 0.626984126984127
+    },
+    {
+      "threshold": 190,
+      "active_fraction": 0.7,
+      "target_aspect": 0.75,
+      "train_accuracy": 0.36507936507936506
+    },
+    {
+      "threshold": 200,
+      "active_fraction": 0.1,
+      "target_aspect": 0.45,
+      "train_accuracy": 0.23015873015873015
+    },
+    {
+      "threshold": 200,
+      "active_fraction": 0.1,
+      "target_aspect": 0.55,
+      "train_accuracy": 0.25396825396825395
+    },
+    {
+      "threshold": 200,
+      "active_fraction": 0.1,
+      "target_aspect": 0.65,
+      "train_accuracy": 0.3412698412698413
+    },
+    {
+      "threshold": 200,
+      "active_fraction": 0.1,
+      "target_aspect": 0.75,
+      "train_accuracy": 0.36507936507936506
+    },
+    {
+      "threshold": 200,
+      "active_fraction": 0.2,
+      "target_aspect": 0.45,
+      "train_accuracy": 0.3888888888888889
+    },
+    {
+      "threshold": 200,
+      "active_fraction": 0.2,
+      "target_aspect": 0.55,
+      "train_accuracy": 0.4603174603174603
+    },
+    {
+      "threshold": 200,
+      "active_fraction": 0.2,
+      "target_aspect": 0.65,
+      "train_accuracy": 0.5317460317460317
+    },
+    {
+      "threshold": 200,
+      "active_fraction": 0.2,
+      "target_aspect": 0.75,
+      "train_accuracy": 0.5317460317460317
+    },
+    {
+      "threshold": 200,
+      "active_fraction": 0.3,
+      "target_aspect": 0.45,
+      "train_accuracy": 0.6111111111111112
+    },
+    {
+      "threshold": 200,
+      "active_fraction": 0.3,
+      "target_aspect": 0.55,
+      "train_accuracy": 0.6507936507936508
+    },
+    {
+      "threshold": 200,
+      "active_fraction": 0.3,
+      "target_aspect": 0.65,
+      "train_accuracy": 0.7063492063492064
+    },
+    {
+      "threshold": 200,
+      "active_fraction": 0.3,
+      "target_aspect": 0.75,
+      "train_accuracy": 0.6507936507936508
+    },
+    {
+      "threshold": 200,
+      "active_fraction": 0.4,
+      "target_aspect": 0.45,
+      "train_accuracy": 0.7142857142857143
+    },
+    {
+      "threshold": 200,
+      "active_fraction": 0.4,
+      "target_aspect": 0.55,
+      "train_accuracy": 0.7380952380952381
+    },
+    {
+      "threshold": 200,
+      "active_fraction": 0.4,
+      "target_aspect": 0.65,
+      "train_accuracy": 0.7380952380952381
+    },
+    {
+      "threshold": 200,
+      "active_fraction": 0.4,
+      "target_aspect": 0.75,
+      "train_accuracy": 0.5873015873015873
+    },
+    {
+      "threshold": 200,
+      "active_fraction": 0.5,
+      "target_aspect": 0.45,
+      "train_accuracy": 0.7936507936507936
+    },
+    {
+      "threshold": 200,
+      "active_fraction": 0.5,
+      "target_aspect": 0.55,
+      "train_accuracy": 0.8015873015873016
+    },
+    {
+      "threshold": 200,
+      "active_fraction": 0.5,
+      "target_aspect": 0.65,
+      "train_accuracy": 0.8174603174603174
+    },
+    {
+      "threshold": 200,
+      "active_fraction": 0.5,
+      "target_aspect": 0.75,
+      "train_accuracy": 0.5158730158730159
+    },
+    {
+      "threshold": 200,
+      "active_fraction": 0.6,
+      "target_aspect": 0.45,
+      "train_accuracy": 0.8253968253968254
+    },
+    {
+      "threshold": 200,
+      "active_fraction": 0.6,
+      "target_aspect": 0.55,
+      "train_accuracy": 0.8571428571428571
+    },
+    {
+      "threshold": 200,
+      "active_fraction": 0.6,
+      "target_aspect": 0.65,
+      "train_accuracy": 0.8333333333333334
+    },
+    {
+      "threshold": 200,
+      "active_fraction": 0.6,
+      "target_aspect": 0.75,
+      "train_accuracy": 0.49206349206349204
+    },
+    {
+      "threshold": 200,
+      "active_fraction": 0.7,
+      "target_aspect": 0.45,
+      "train_accuracy": 0.6587301587301587
+    },
+    {
+      "threshold": 200,
+      "active_fraction": 0.7,
+      "target_aspect": 0.55,
+      "train_accuracy": 0.6666666666666666
+    },
+    {
+      "threshold": 200,
+      "active_fraction": 0.7,
+      "target_aspect": 0.65,
+      "train_accuracy": 0.6190476190476191
+    },
+    {
+      "threshold": 200,
+      "active_fraction": 0.7,
+      "target_aspect": 0.75,
+      "train_accuracy": 0.3333333333333333
+    },
+    {
+      "threshold": 210,
+      "active_fraction": 0.1,
+      "target_aspect": 0.45,
+      "train_accuracy": 0.25396825396825395
+    },
+    {
+      "threshold": 210,
+      "active_fraction": 0.1,
+      "target_aspect": 0.55,
+      "train_accuracy": 0.2857142857142857
+    },
+    {
+      "threshold": 210,
+      "active_fraction": 0.1,
+      "target_aspect": 0.65,
+      "train_accuracy": 0.35714285714285715
+    },
+    {
+      "threshold": 210,
+      "active_fraction": 0.1,
+      "target_aspect": 0.75,
+      "train_accuracy": 0.3888888888888889
+    },
+    {
+      "threshold": 210,
+      "active_fraction": 0.2,
+      "target_aspect": 0.45,
+      "train_accuracy": 0.4603174603174603
+    },
+    {
+      "threshold": 210,
+      "active_fraction": 0.2,
+      "target_aspect": 0.55,
+      "train_accuracy": 0.5317460317460317
+    },
+    {
+      "threshold": 210,
+      "active_fraction": 0.2,
+      "target_aspect": 0.65,
+      "train_accuracy": 0.6111111111111112
+    },
+    {
+      "threshold": 210,
+      "active_fraction": 0.2,
+      "target_aspect": 0.75,
+      "train_accuracy": 0.5793650793650794
+    },
+    {
+      "threshold": 210,
+      "active_fraction": 0.3,
+      "target_aspect": 0.45,
+      "train_accuracy": 0.7142857142857143
+    },
+    {
+      "threshold": 210,
+      "active_fraction": 0.3,
+      "target_aspect": 0.55,
+      "train_accuracy": 0.746031746031746
+    },
+    {
+      "threshold": 210,
+      "active_fraction": 0.3,
+      "target_aspect": 0.65,
+      "train_accuracy": 0.7698412698412699
+    },
+    {
+      "threshold": 210,
+      "active_fraction": 0.3,
+      "target_aspect": 0.75,
+      "train_accuracy": 0.6666666666666666
+    },
+    {
+      "threshold": 210,
+      "active_fraction": 0.4,
+      "target_aspect": 0.45,
+      "train_accuracy": 0.7857142857142857
+    },
+    {
+      "threshold": 210,
+      "active_fraction": 0.4,
+      "target_aspect": 0.55,
+      "train_accuracy": 0.8174603174603174
+    },
+    {
+      "threshold": 210,
+      "active_fraction": 0.4,
+      "target_aspect": 0.65,
+      "train_accuracy": 0.8095238095238095
+    },
+    {
+      "threshold": 210,
+      "active_fraction": 0.4,
+      "target_aspect": 0.75,
+      "train_accuracy": 0.626984126984127
+    },
+    {
+      "threshold": 210,
+      "active_fraction": 0.5,
+      "target_aspect": 0.45,
+      "train_accuracy": 0.8253968253968254
+    },
+    {
+      "threshold": 210,
+      "active_fraction": 0.5,
+      "target_aspect": 0.55,
+      "train_accuracy": 0.8412698412698413
+    },
+    {
+      "threshold": 210,
+      "active_fraction": 0.5,
+      "target_aspect": 0.65,
+      "train_accuracy": 0.8333333333333334
+    },
+    {
+      "threshold": 210,
+      "active_fraction": 0.5,
+      "target_aspect": 0.75,
+      "train_accuracy": 0.5476190476190477
+    },
+    {
+      "threshold": 210,
+      "active_fraction": 0.6,
+      "target_aspect": 0.45,
+      "train_accuracy": 0.8333333333333334
+    },
+    {
+      "threshold": 210,
+      "active_fraction": 0.6,
+      "target_aspect": 0.55,
+      "train_accuracy": 0.8571428571428571
+    },
+    {
+      "threshold": 210,
+      "active_fraction": 0.6,
+      "target_aspect": 0.65,
+      "train_accuracy": 0.8333333333333334
+    },
+    {
+      "threshold": 210,
+      "active_fraction": 0.6,
+      "target_aspect": 0.75,
+      "train_accuracy": 0.47619047619047616
+    },
+    {
+      "threshold": 210,
+      "active_fraction": 0.7,
+      "target_aspect": 0.45,
+      "train_accuracy": 0.6746031746031746
+    },
+    {
+      "threshold": 210,
+      "active_fraction": 0.7,
+      "target_aspect": 0.55,
+      "train_accuracy": 0.6825396825396826
+    },
+    {
+      "threshold": 210,
+      "active_fraction": 0.7,
+      "target_aspect": 0.65,
+      "train_accuracy": 0.626984126984127
+    },
+    {
+      "threshold": 210,
+      "active_fraction": 0.7,
+      "target_aspect": 0.75,
+      "train_accuracy": 0.3253968253968254
+    },
+    {
+      "threshold": 220,
+      "active_fraction": 0.1,
+      "target_aspect": 0.45,
+      "train_accuracy": 0.2777777777777778
+    },
+    {
+      "threshold": 220,
+      "active_fraction": 0.1,
+      "target_aspect": 0.55,
+      "train_accuracy": 0.30952380952380953
+    },
+    {
+      "threshold": 220,
+      "active_fraction": 0.1,
+      "target_aspect": 0.65,
+      "train_accuracy": 0.3968253968253968
+    },
+    {
+      "threshold": 220,
+      "active_fraction": 0.1,
+      "target_aspect": 0.75,
+      "train_accuracy": 0.4126984126984127
+    },
+    {
+      "threshold": 220,
+      "active_fraction": 0.2,
+      "target_aspect": 0.45,
+      "train_accuracy": 0.5158730158730159
+    },
+    {
+      "threshold": 220,
+      "active_fraction": 0.2,
+      "target_aspect": 0.55,
+      "train_accuracy": 0.5952380952380952
+    },
+    {
+      "threshold": 220,
+      "active_fraction": 0.2,
+      "target_aspect": 0.65,
+      "train_accuracy": 0.6587301587301587
+    },
+    {
+      "threshold": 220,
+      "active_fraction": 0.2,
+      "target_aspect": 0.75,
+      "train_accuracy": 0.5952380952380952
+    },
+    {
+      "threshold": 220,
+      "active_fraction": 0.3,
+      "target_aspect": 0.45,
+      "train_accuracy": 0.746031746031746
+    },
+    {
+      "threshold": 220,
+      "active_fraction": 0.3,
+      "target_aspect": 0.55,
+      "train_accuracy": 0.7777777777777778
+    },
+    {
+      "threshold": 220,
+      "active_fraction": 0.3,
+      "target_aspect": 0.65,
+      "train_accuracy": 0.8095238095238095
+    },
+    {
+      "threshold": 220,
+      "active_fraction": 0.3,
+      "target_aspect": 0.75,
+      "train_accuracy": 0.7142857142857143
+    },
+    {
+      "threshold": 220,
+      "active_fraction": 0.4,
+      "target_aspect": 0.45,
+      "train_accuracy": 0.8095238095238095
+    },
+    {
+      "threshold": 220,
+      "active_fraction": 0.4,
+      "target_aspect": 0.55,
+      "train_accuracy": 0.8412698412698413
+    },
+    {
+      "threshold": 220,
+      "active_fraction": 0.4,
+      "target_aspect": 0.65,
+      "train_accuracy": 0.8333333333333334
+    },
+    {
+      "threshold": 220,
+      "active_fraction": 0.4,
+      "target_aspect": 0.75,
+      "train_accuracy": 0.6507936507936508
+    },
+    {
+      "threshold": 220,
+      "active_fraction": 0.5,
+      "target_aspect": 0.45,
+      "train_accuracy": 0.8412698412698413
+    },
+    {
+      "threshold": 220,
+      "active_fraction": 0.5,
+      "target_aspect": 0.55,
+      "train_accuracy": 0.8650793650793651
+    },
+    {
+      "threshold": 220,
+      "active_fraction": 0.5,
+      "target_aspect": 0.65,
+      "train_accuracy": 0.8492063492063492
+    },
+    {
+      "threshold": 220,
+      "active_fraction": 0.5,
+      "target_aspect": 0.75,
+      "train_accuracy": 0.5476190476190477
+    },
+    {
+      "threshold": 220,
+      "active_fraction": 0.6,
+      "target_aspect": 0.45,
+      "train_accuracy": 0.8333333333333334
+    },
+    {
+      "threshold": 220,
+      "active_fraction": 0.6,
+      "target_aspect": 0.55,
+      "train_accuracy": 0.8571428571428571
+    },
+    {
+      "threshold": 220,
+      "active_fraction": 0.6,
+      "target_aspect": 0.65,
+      "train_accuracy": 0.8333333333333334
+    },
+    {
+      "threshold": 220,
+      "active_fraction": 0.6,
+      "target_aspect": 0.75,
+      "train_accuracy": 0.47619047619047616
+    },
+    {
+      "threshold": 220,
+      "active_fraction": 0.7,
+      "target_aspect": 0.45,
+      "train_accuracy": 0.6428571428571429
+    },
+    {
+      "threshold": 220,
+      "active_fraction": 0.7,
+      "target_aspect": 0.55,
+      "train_accuracy": 0.6587301587301587
+    },
+    {
+      "threshold": 220,
+      "active_fraction": 0.7,
+      "target_aspect": 0.65,
+      "train_accuracy": 0.626984126984127
+    },
+    {
+      "threshold": 220,
+      "active_fraction": 0.7,
+      "target_aspect": 0.75,
+      "train_accuracy": 0.3253968253968254
+    },
+    {
+      "threshold": 230,
+      "active_fraction": 0.1,
+      "target_aspect": 0.45,
+      "train_accuracy": 0.30952380952380953
+    },
+    {
+      "threshold": 230,
+      "active_fraction": 0.1,
+      "target_aspect": 0.55,
+      "train_accuracy": 0.36507936507936506
+    },
+    {
+      "threshold": 230,
+      "active_fraction": 0.1,
+      "target_aspect": 0.65,
+      "train_accuracy": 0.42857142857142855
+    },
+    {
+      "threshold": 230,
+      "active_fraction": 0.1,
+      "target_aspect": 0.75,
+      "train_accuracy": 0.4365079365079365
+    },
+    {
+      "threshold": 230,
+      "active_fraction": 0.2,
+      "target_aspect": 0.45,
+      "train_accuracy": 0.5793650793650794
+    },
+    {
+      "threshold": 230,
+      "active_fraction": 0.2,
+      "target_aspect": 0.55,
+      "train_accuracy": 0.6349206349206349
+    },
+    {
+      "threshold": 230,
+      "active_fraction": 0.2,
+      "target_aspect": 0.65,
+      "train_accuracy": 0.6904761904761905
+    },
+    {
+      "threshold": 230,
+      "active_fraction": 0.2,
+      "target_aspect": 0.75,
+      "train_accuracy": 0.6507936507936508
+    },
+    {
+      "threshold": 230,
+      "active_fraction": 0.3,
+      "target_aspect": 0.45,
+      "train_accuracy": 0.7698412698412699
+    },
+    {
+      "threshold": 230,
+      "active_fraction": 0.3,
+      "target_aspect": 0.55,
+      "train_accuracy": 0.8095238095238095
+    },
+    {
+      "threshold": 230,
+      "active_fraction": 0.3,
+      "target_aspect": 0.65,
+      "train_accuracy": 0.8412698412698413
+    },
+    {
+      "threshold": 230,
+      "active_fraction": 0.3,
+      "target_aspect": 0.75,
+      "train_accuracy": 0.7222222222222222
+    },
+    {
+      "threshold": 230,
+      "active_fraction": 0.4,
+      "target_aspect": 0.45,
+      "train_accuracy": 0.8333333333333334
+    },
+    {
+      "threshold": 230,
+      "active_fraction": 0.4,
+      "target_aspect": 0.55,
+      "train_accuracy": 0.873015873015873
+    },
+    {
+      "threshold": 230,
+      "active_fraction": 0.4,
+      "target_aspect": 0.65,
+      "train_accuracy": 0.8571428571428571
+    },
+    {
+      "threshold": 230,
+      "active_fraction": 0.4,
+      "target_aspect": 0.75,
+      "train_accuracy": 0.6507936507936508
+    },
+    {
+      "threshold": 230,
+      "active_fraction": 0.5,
+      "target_aspect": 0.45,
+      "train_accuracy": 0.8492063492063492
+    },
+    {
+      "threshold": 230,
+      "active_fraction": 0.5,
+      "target_aspect": 0.55,
+      "train_accuracy": 0.8650793650793651
+    },
+    {
+      "threshold": 230,
+      "active_fraction": 0.5,
+      "target_aspect": 0.65,
+      "train_accuracy": 0.8571428571428571
+    },
+    {
+      "threshold": 230,
+      "active_fraction": 0.5,
+      "target_aspect": 0.75,
+      "train_accuracy": 0.5476190476190477
+    },
+    {
+      "threshold": 230,
+      "active_fraction": 0.6,
+      "target_aspect": 0.45,
+      "train_accuracy": 0.8174603174603174
+    },
+    {
+      "threshold": 230,
+      "active_fraction": 0.6,
+      "target_aspect": 0.55,
+      "train_accuracy": 0.8412698412698413
+    },
+    {
+      "threshold": 230,
+      "active_fraction": 0.6,
+      "target_aspect": 0.65,
+      "train_accuracy": 0.8174603174603174
+    },
+    {
+      "threshold": 230,
+      "active_fraction": 0.6,
+      "target_aspect": 0.75,
+      "train_accuracy": 0.47619047619047616
+    },
+    {
+      "threshold": 230,
+      "active_fraction": 0.7,
+      "target_aspect": 0.45,
+      "train_accuracy": 0.6111111111111112
+    },
+    {
+      "threshold": 230,
+      "active_fraction": 0.7,
+      "target_aspect": 0.55,
+      "train_accuracy": 0.6190476190476191
+    },
+    {
+      "threshold": 230,
+      "active_fraction": 0.7,
+      "target_aspect": 0.65,
+      "train_accuracy": 0.5793650793650794
+    },
+    {
+      "threshold": 230,
+      "active_fraction": 0.7,
+      "target_aspect": 0.75,
+      "train_accuracy": 0.30158730158730157
+    },
+    {
+      "threshold": 240,
+      "active_fraction": 0.1,
+      "target_aspect": 0.45,
+      "train_accuracy": 0.3412698412698413
+    },
+    {
+      "threshold": 240,
+      "active_fraction": 0.1,
+      "target_aspect": 0.55,
+      "train_accuracy": 0.40476190476190477
+    },
+    {
+      "threshold": 240,
+      "active_fraction": 0.1,
+      "target_aspect": 0.65,
+      "train_accuracy": 0.47619047619047616
+    },
+    {
+      "threshold": 240,
+      "active_fraction": 0.1,
+      "target_aspect": 0.75,
+      "train_accuracy": 0.4603174603174603
+    },
+    {
+      "threshold": 240,
+      "active_fraction": 0.2,
+      "target_aspect": 0.45,
+      "train_accuracy": 0.6349206349206349
+    },
+    {
+      "threshold": 240,
+      "active_fraction": 0.2,
+      "target_aspect": 0.55,
+      "train_accuracy": 0.6825396825396826
+    },
+    {
+      "threshold": 240,
+      "active_fraction": 0.2,
+      "target_aspect": 0.65,
+      "train_accuracy": 0.7301587301587301
+    },
+    {
+      "threshold": 240,
+      "active_fraction": 0.2,
+      "target_aspect": 0.75,
+      "train_accuracy": 0.6746031746031746
+    },
+    {
+      "threshold": 240,
+      "active_fraction": 0.3,
+      "target_aspect": 0.45,
+      "train_accuracy": 0.8015873015873016
+    },
+    {
+      "threshold": 240,
+      "active_fraction": 0.3,
+      "target_aspect": 0.55,
+      "train_accuracy": 0.8253968253968254
+    },
+    {
+      "threshold": 240,
+      "active_fraction": 0.3,
+      "target_aspect": 0.65,
+      "train_accuracy": 0.8571428571428571
+    },
+    {
+      "threshold": 240,
+      "active_fraction": 0.3,
+      "target_aspect": 0.75,
+      "train_accuracy": 0.7301587301587301
+    },
+    {
+      "threshold": 240,
+      "active_fraction": 0.4,
+      "target_aspect": 0.45,
+      "train_accuracy": 0.8492063492063492
+    },
+    {
+      "threshold": 240,
+      "active_fraction": 0.4,
+      "target_aspect": 0.55,
+      "train_accuracy": 0.8809523809523809
+    },
+    {
+      "threshold": 240,
+      "active_fraction": 0.4,
+      "target_aspect": 0.65,
+      "train_accuracy": 0.8650793650793651
+    },
+    {
+      "threshold": 240,
+      "active_fraction": 0.4,
+      "target_aspect": 0.75,
+      "train_accuracy": 0.6190476190476191
+    },
+    {
+      "threshold": 240,
+      "active_fraction": 0.5,
+      "target_aspect": 0.45,
+      "train_accuracy": 0.8650793650793651
+    },
+    {
+      "threshold": 240,
+      "active_fraction": 0.5,
+      "target_aspect": 0.55,
+      "train_accuracy": 0.8809523809523809
+    },
+    {
+      "threshold": 240,
+      "active_fraction": 0.5,
+      "target_aspect": 0.65,
+      "train_accuracy": 0.8571428571428571
+    },
+    {
+      "threshold": 240,
+      "active_fraction": 0.5,
+      "target_aspect": 0.75,
+      "train_accuracy": 0.5396825396825397
+    },
+    {
+      "threshold": 240,
+      "active_fraction": 0.6,
+      "target_aspect": 0.45,
+      "train_accuracy": 0.7777777777777778
+    },
+    {
+      "threshold": 240,
+      "active_fraction": 0.6,
+      "target_aspect": 0.55,
+      "train_accuracy": 0.8095238095238095
+    },
+    {
+      "threshold": 240,
+      "active_fraction": 0.6,
+      "target_aspect": 0.65,
+      "train_accuracy": 0.7936507936507936
+    },
+    {
+      "threshold": 240,
+      "active_fraction": 0.6,
+      "target_aspect": 0.75,
+      "train_accuracy": 0.4444444444444444
+    },
+    {
+      "threshold": 240,
+      "active_fraction": 0.7,
+      "target_aspect": 0.45,
+      "train_accuracy": 0.5873015873015873
+    },
+    {
+      "threshold": 240,
+      "active_fraction": 0.7,
+      "target_aspect": 0.55,
+      "train_accuracy": 0.6031746031746031
+    },
+    {
+      "threshold": 240,
+      "active_fraction": 0.7,
+      "target_aspect": 0.65,
+      "train_accuracy": 0.5396825396825397
+    },
+    {
+      "threshold": 240,
+      "active_fraction": 0.7,
+      "target_aspect": 0.75,
+      "train_accuracy": 0.29365079365079366
+    },
+    {
+      "threshold": 250,
+      "active_fraction": 0.1,
+      "target_aspect": 0.45,
+      "train_accuracy": 0.4444444444444444
+    },
+    {
+      "threshold": 250,
+      "active_fraction": 0.1,
+      "target_aspect": 0.55,
+      "train_accuracy": 0.5158730158730159
+    },
+    {
+      "threshold": 250,
+      "active_fraction": 0.1,
+      "target_aspect": 0.65,
+      "train_accuracy": 0.6428571428571429
+    },
+    {
+      "threshold": 250,
+      "active_fraction": 0.1,
+      "target_aspect": 0.75,
+      "train_accuracy": 0.5793650793650794
+    },
+    {
+      "threshold": 250,
+      "active_fraction": 0.2,
+      "target_aspect": 0.45,
+      "train_accuracy": 0.746031746031746
+    },
+    {
+      "threshold": 250,
+      "active_fraction": 0.2,
+      "target_aspect": 0.55,
+      "train_accuracy": 0.7777777777777778
+    },
+    {
+      "threshold": 250,
+      "active_fraction": 0.2,
+      "target_aspect": 0.65,
+      "train_accuracy": 0.8095238095238095
+    },
+    {
+      "threshold": 250,
+      "active_fraction": 0.2,
+      "target_aspect": 0.75,
+      "train_accuracy": 0.7301587301587301
+    },
+    {
+      "threshold": 250,
+      "active_fraction": 0.3,
+      "target_aspect": 0.45,
+      "train_accuracy": 0.8412698412698413
+    },
+    {
+      "threshold": 250,
+      "active_fraction": 0.3,
+      "target_aspect": 0.55,
+      "train_accuracy": 0.873015873015873
+    },
+    {
+      "threshold": 250,
+      "active_fraction": 0.3,
+      "target_aspect": 0.65,
+      "train_accuracy": 0.8968253968253969
+    },
+    {
+      "threshold": 250,
+      "active_fraction": 0.3,
+      "target_aspect": 0.75,
+      "train_accuracy": 0.6984126984126984
+    },
+    {
+      "threshold": 250,
+      "active_fraction": 0.4,
+      "target_aspect": 0.45,
+      "train_accuracy": 0.8650793650793651
+    },
+    {
+      "threshold": 250,
+      "active_fraction": 0.4,
+      "target_aspect": 0.55,
+      "train_accuracy": 0.8809523809523809
+    },
+    {
+      "threshold": 250,
+      "active_fraction": 0.4,
+      "target_aspect": 0.65,
+      "train_accuracy": 0.873015873015873
+    },
+    {
+      "threshold": 250,
+      "active_fraction": 0.4,
+      "target_aspect": 0.75,
+      "train_accuracy": 0.5714285714285714
+    },
+    {
+      "threshold": 250,
+      "active_fraction": 0.5,
+      "target_aspect": 0.45,
+      "train_accuracy": 0.8174603174603174
+    },
+    {
+      "threshold": 250,
+      "active_fraction": 0.5,
+      "target_aspect": 0.55,
+      "train_accuracy": 0.8333333333333334
+    },
+    {
+      "threshold": 250,
+      "active_fraction": 0.5,
+      "target_aspect": 0.65,
+      "train_accuracy": 0.8015873015873016
+    },
+    {
+      "threshold": 250,
+      "active_fraction": 0.5,
+      "target_aspect": 0.75,
+      "train_accuracy": 0.5079365079365079
+    },
+    {
+      "threshold": 250,
+      "active_fraction": 0.6,
+      "target_aspect": 0.45,
+      "train_accuracy": 0.6190476190476191
+    },
+    {
+      "threshold": 250,
+      "active_fraction": 0.6,
+      "target_aspect": 0.55,
+      "train_accuracy": 0.6428571428571429
+    },
+    {
+      "threshold": 250,
+      "active_fraction": 0.6,
+      "target_aspect": 0.65,
+      "train_accuracy": 0.6428571428571429
+    },
+    {
+      "threshold": 250,
+      "active_fraction": 0.6,
+      "target_aspect": 0.75,
+      "train_accuracy": 0.36507936507936506
+    },
+    {
+      "threshold": 250,
+      "active_fraction": 0.7,
+      "target_aspect": 0.45,
+      "train_accuracy": 0.48412698412698413
+    },
+    {
+      "threshold": 250,
+      "active_fraction": 0.7,
+      "target_aspect": 0.55,
+      "train_accuracy": 0.5
+    },
+    {
+      "threshold": 250,
+      "active_fraction": 0.7,
+      "target_aspect": 0.65,
+      "train_accuracy": 0.42857142857142855
+    },
+    {
+      "threshold": 250,
+      "active_fraction": 0.7,
+      "target_aspect": 0.75,
+      "train_accuracy": 0.1984126984126984
+    }
+  ],
+  "caveat": "Validation labels were evaluated only after selecting parameters on train; small split limits conclusions."
+}
